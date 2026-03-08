@@ -56,8 +56,8 @@ init(build-PatientDetails):=FALSE;
 init(build-LaboratoryTests):=FALSE;
 
 next(state):=case
-             state=s0: {s1,s2};
-			 state=s1: s12;
+             state=s0: {s1,s12};
+			 state=s1: {s0,s2};
 			 state=s2: s3;
 			 state=s3: {s4,s5};
 			 state=s4: {s6,s9};
